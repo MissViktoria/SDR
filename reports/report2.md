@@ -6,6 +6,6 @@
 			(˚ˎ 。7  
 		    |、˜〵          
 	    	じしˍ,)ノ
-![[Pasted image 20261127131349.png]]
+![Схема приемника](Pasted%20image%2020261127131349.png)
 #### Вывод водопада и спектра. 
 * is in the development. we forgot to take a screenshot. *
